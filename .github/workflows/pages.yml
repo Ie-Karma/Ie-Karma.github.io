@@ -26,6 +26,7 @@ jobs:
           mkdir sitio
           cp index.html config.js portadas.js brota.js estilo.css sitio/
           cp -r assets sitio/
+          printf 'User-agent: *\nAllow: /\n' > sitio/robots.txt
       - uses: actions/upload-pages-artifact@v4
         with:
           path: sitio
