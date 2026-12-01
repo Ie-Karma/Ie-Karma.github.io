@@ -8,5 +8,10 @@ window.PORTADAS = {
   "https://www.instagram.com/p/Dfg_UTRDB0H/": "assets/portadas/Dfg_UTRDB0H.webp",
   "https://www.instagram.com/p/DfjibiEkaN9/": "assets/portadas/DfjibiEkaN9.webp",
   "https://www.instagram.com/p/DfPHKz8kV1y/": "assets/portadas/DfPHKz8kV1y.webp",
-  "https://www.instagram.com/p/DfKqSNMjA8g/": "assets/portadas/DfKqSNMjA8g.webp"
+  "https://www.instagram.com/p/DfKqSNMjA8g/": "assets/portadas/DfKqSNMjA8g.webp",
+  "https://www.instagram.com/p/DcMQskiDK05/": "assets/portadas/DcMQskiDK05.jpg",
+  "https://www.instagram.com/reel/DTBGRhzjAe9/": "assets/portadas/DTBGRhzjAe9.jpg",
+  "https://www.instagram.com/p/DVOynKnDFLb/": "assets/portadas/DVOynKnDFLb.jpg",
+  "https://www.instagram.com/p/DZIkvFzjD5m/": "assets/portadas/DZIkvFzjD5m.jpg",
+  "https://www.instagram.com/p/Dck9-OnjPKL/": "assets/portadas/Dck9-OnjPKL.jpg"
 };
