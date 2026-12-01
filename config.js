@@ -1,4 +1,3 @@
-// Pega los enlaces en publicaciones, en el orden que quieras.
 window.BROTA = {
   "email": "hola@brotaestudiofloral.es",
   "instagram": "https://www.instagram.com/brotaestudiofloral/",
