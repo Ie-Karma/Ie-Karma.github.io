@@ -33,6 +33,10 @@ jobs:
         uses: actions/checkout@v3
       - name: Setup Pages
         uses: actions/configure-pages@v3
+      - name: Versionar la hoja de estilos
+        env:
+          CSS_VERSION: ${{ hashFiles('estilo.css') }}
+        run: sed -i -E "s|href=\"estilo\.css\?v=[0-9a-f]+\"|href=\"estilo.css?v=${CSS_VERSION}\"|" index.html
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v1
         with:

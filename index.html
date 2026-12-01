@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#ffffff">
     <title>Brota — Estudio floral en Madrid</title>
     <link rel="icon" href="assets/icono.png">
-    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="estilo.css?v=1db7c1d50af9">
     <script defer src="config.js"></script>
     <script defer src="portadas.js"></script>
     <script defer src="brota.js"></script>
@@ -23,7 +23,14 @@
             <div class="rail" id="rail" tabindex="0" role="region" aria-roledescription="carrusel"
                 aria-label="Fotos de Instagram. Usa las flechas para navegar."></div>
             <div class="archive-tools">
-                <div class="source"><button id="open-post">Ver en Instagram</button></div>
+                <button id="open-post" type="button" aria-label="Ver publicación en Instagram" aria-haspopup="dialog">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.6" aria-hidden="true" focusable="false">
+                        <rect x="3" y="3" width="18" height="18" rx="5"/>
+                        <circle cx="12" cy="12" r="4.25"/>
+                        <circle cx="17.5" cy="6.6" r="1" fill="currentColor" stroke="none"/>
+                    </svg>
+                </button>
                 <div class="caption">
                     <output id="counter" aria-live="polite"></output>
                     <div class="arrows"><button id="prev" aria-label="Foto anterior">‹</button><button id="next"

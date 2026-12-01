@@ -25,8 +25,11 @@ jobs:
       - run: |
           mkdir sitio
           cp index.html config.js portadas.js brota.js estilo.css sitio/
+          sed -i -E "s|href=\"estilo\.css\?v=[0-9a-f]+\"|href=\"estilo.css?v=${CSS_VERSION}\"|" sitio/index.html
           cp -r assets sitio/
           printf 'User-agent: *\nAllow: /\n' > sitio/robots.txt
+        env:
+          CSS_VERSION: ${{ hashFiles('estilo.css') }}
       - uses: actions/upload-pages-artifact@v4
         with:
           path: sitio
