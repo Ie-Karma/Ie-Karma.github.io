@@ -15,25 +15,24 @@
 </head>
 
 <body id="inicio"><a class="skip" href="#archivo">Saltar a las fotografías</a>
-    <header><a href="#inicio" class="brand"></a>
+    <header><a href="#inicio" class="brand" aria-label="Brota, inicio"></a>
         <nav aria-label="Principal"><a href="#archivo">Archivo</a><a href="#contacto">Contacto</a></nav>
     </header>
     <main>
-        <section class="mast" aria-label="Brota ESTUDIO FLORAL">
-            <h1><img src="assets/brota.png" alt="Brota"><span>ESTUDIO<br>FLORAL.</span></h1>
+        <section class="mast" aria-labelledby="estudio">
+            <h1 id="estudio"><img src="assets/brota.png" alt="Brota"><span>Estudio floral</span></h1>
         </section>
         <section id="archivo" aria-label="Archivo fotográfico">
-            <div class="railhead">
-                <h2>Archivo floral</h2><span>Brota en Instagram</span>
-            </div>
             <div class="rail" id="rail" tabindex="0" role="region" aria-roledescription="carrusel"
                 aria-label="Fotos de Instagram. Usa las flechas para navegar."></div>
-            <div class="caption">
-                <div><output id="counter" aria-live="polite"></output></div>
-                <div class="arrows"><button id="prev" aria-label="Foto anterior">‹</button><button id="next"
+            <div class="archive-tools">
+                <div class="source"><button id="open-post">Ver en Instagram</button></div>
+                <div class="caption">
+                    <output id="counter" aria-live="polite"></output>
+                    <div class="arrows"><button id="prev" aria-label="Foto anterior">‹</button><button id="next"
                         aria-label="Foto siguiente">›</button></div>
+                </div>
             </div>
-            <div class="source"><button id="open-post">Ver este post en Instagram</button></div>
         </section>
         <section id="contacto">
             <div class="contact-inner">
@@ -43,7 +42,6 @@
         </section>
     </main>
     <footer>
-        <span>Brota Estudio Floral</span>
         <span>Madrid, España</span>
         <a href="#inicio">Volver arriba</a>
     </footer>
