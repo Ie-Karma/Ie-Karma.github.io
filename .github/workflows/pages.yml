@@ -1,0 +1,43 @@
+name: Publicar Brota
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: brota-pages
+  cancel-in-progress: false
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/cache@v4
+        with:
+          path: assets/portadas
+          key: portadas-v1-${{ hashFiles('config.js') }}
+          restore-keys: portadas-v1-
+      - run: node actualizar.mjs
+      - run: |
+          mkdir sitio
+          cp index.html config.js portadas.js brota.js estilo.css sitio/
+          cp -r assets sitio/
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: sitio
+  publicar:
+    needs: preparar
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deploy
