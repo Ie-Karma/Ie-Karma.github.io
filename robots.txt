@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brotaestudiofloral.es/sitemap.xml
